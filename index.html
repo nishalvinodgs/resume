@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume – Nishal Vinod</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-semibold" href="#">Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto nav-links">
+        <li class="nav-item"><a class="nav-link active" href="#summary">Summary</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container my-5 fade-in">
+  <div class="card shadow-lg border-0">
+    <div class="card-body p-5 slide-up">
+
+      <!-- HEADER -->
+      <section class="mb-5 text-center">
+        <h1 class="fw-bold">Nishal Vinod</h1>
+        <p class="text-muted mb-1">Student / Fresher</p>
+        <p class="mb-0">+91 7306090241 | nishalvinodgs@gmail.com | LinkedIn</p>
+      </section>
+
+      <!-- SUMMARY -->
+      <section id="summary" class="mb-5">
+        <h2 class="section-title">Summary</h2>
+        <p>
+          Final-year BCA student with a strong foundation in computer science and hands-on experience in full-stack web development using HTML, CSS, JavaScript, PHP, and MySQL. Proficient in building responsive, secure, and database-driven applications. Familiar with Agile methodologies and capable of contributing effectively in fast-paced, remote-first environments.
+        </p>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="mb-5">
+        <h2 class="section-title">Technical & Soft Skills</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h6>Technical Skills</h6>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Python, C++, Java</li>
+              <li class="list-group-item">HTML, CSS, JavaScript, PHP</li>
+              <li class="list-group-item">MySQL, SQL, CRUD Operations</li>
+              <li class="list-group-item">Testing, Debugging, Troubleshooting</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h6>Soft Skills</h6>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Teamwork & Collaboration</li>
+              <li class="list-group-item">Communication</li>
+              <li class="list-group-item">Leadership</li>
+              <li class="list-group-item">Adaptability & Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="mb-5">
+        <h2 class="section-title">Education</h2>
+        <ul class="list-group">
+          <li class="list-group-item">
+            <strong>Bachelor of Computer Applications</strong><br>
+            Marian College Kuttikkanam Autonomous<br>
+            <span class="text-muted">2023 – Ongoing</span>
+          </li>
+          <li class="list-group-item">
+            <strong>Higher Secondary Education</strong><br>
+            St. Jerome’s HSS Vellayamkudy (Kerala State Board)<br>
+            <span class="text-muted">2023</span>
+          </li>
+          <li class="list-group-item">
+            <strong>Secondary Education (10th)</strong><br>
+            Ossanam English Medium HSS Kattappana (Kerala State Board)<br>
+            <span class="text-muted">2021</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="mb-5">
+        <h2 class="section-title">Project & Certifications</h2>
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">SaaS Web Application – Second-Hand Product Trading</h5>
+            <p class="card-text">
+              Built a responsive SaaS platform using HTML, CSS, JavaScript, PHP, MySQL, and AJAX.
+              Implemented secure authentication, role-based access control (RBAC), CRUD operations, and SQL-based database management.
+              Followed Agile methodology including requirement analysis, testing, and troubleshooting.
+            </p>
+          </div>
+        </div>
+        <ul class="list-group">
+          <li class="list-group-item">Cyber Security Internship – ICT Academy of Kerala (1 Month)</li>
+          <li class="list-group-item">RPA – Process Automation using UiPath (Udemy, 7.5 Hours)</li>
+        </ul>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="bg-dark text-white p-4 rounded">
+        <h2>Contact</h2>
+        <p><strong>Phone:</strong> +91 7306090241</p>
+        <p><strong>Email:</strong> nishalvinodgs@gmail.com</p>
+        <p><strong>LinkedIn:</strong> linkedin.com</p>
+      </section>
+
+      <!-- PRINT -->
+      <div class="text-center mt-4 no-print">
+        <button id="printBtn" class="btn btn-primary">Print Resume</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<!--
+style.css (same as previous resume)
+script.js (same as previous resume)
+-->

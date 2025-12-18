@@ -1,0 +1,7 @@
+body { font-family: 'Inter', sans-serif; background:#f8f9fa; }
+.section-title { border-bottom:4px solid #0d6efd; margin-bottom:20px; padding-bottom:6px; }
+.fade-in { animation: fadeIn .8s ease-in-out; }
+.slide-up { animation: slideUp .8s ease-out; }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:none} }
+@media print { nav,.no-print{display:none} }
